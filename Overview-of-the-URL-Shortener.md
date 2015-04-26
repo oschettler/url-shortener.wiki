@@ -2,6 +2,8 @@ Welcome to the bare bones URL shortener. This software has one function. Install
 
 To manipulate the mappings, the URL shortener sports a simple admin interface. To authenticate, the admin interface requires you to have a Chefkoch account with `admin` role. 
 
+![Login screen](https://raw.githubusercontent.com/oschettler/url-shortener/master/public/img/login.png)
 
+You can use this account to log in and edit existing links or create new ones.
 
-You can use this account to log in and edit existing or create new links.
+![Admin screen](https://raw.githubusercontent.com/oschettler/url-shortener/master/public/img/admin.png)
