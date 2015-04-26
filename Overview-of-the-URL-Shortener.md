@@ -7,3 +7,5 @@ To manipulate the mappings, the URL shortener sports a simple admin interface. T
 You can use this account to log in and edit existing links or create new ones.
 
 ![Admin screen](https://raw.githubusercontent.com/oschettler/url-shortener/master/public/img/admin.png)
+
+The backend uses the Lumen PHP micro framework. The admin interface is implemented using a simple REST interface. A middleware authenticates against the Chefkoch API. The admin frontend uses jQuery and RiotJS to provide a login screen and a list with mappings. The list itself is content editable to provide for in-place updates.   
