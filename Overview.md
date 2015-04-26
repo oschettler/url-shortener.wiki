@@ -1,0 +1,1 @@
+Welcome to the bare bones URL shortener. This software has one function. Installed on a short domain, e.g. `cis.pm`, it reads the request URI, e.g. `olav`, maps it to a target and redirects the request there. Try it: [cis.pm/olav](http://cis.pm/olav) 
