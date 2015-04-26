@@ -1,1 +1,7 @@
 Welcome to the bare bones URL shortener. This software has one function. Installed on a short domain, e.g. `cis.pm`, it reads the request URI, e.g. `olav`, maps it to a target and redirects the request there. Try it: [cis.pm/olav](http://cis.pm/olav) 
+
+To manipulate the mappings, the URL shortener sports a simple admin interface. To authenticate, the admin interface requires you to have a Chefkoch account with `admin` role. 
+
+
+
+You can use this account to log in and edit existing or create new links.
